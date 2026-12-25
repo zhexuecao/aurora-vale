@@ -1,5 +1,11 @@
 # 🌿 Aurora Vale — A Tiny Open World
 
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/zhexuecao/aurora-vale/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/zhexuecao/aurora-vale/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+
+Entered in the [make.fun open world game bounty](https://make.fun/bounty/best-open-world-game-20261224-0000).
+
 A complete, original, top-down **open-world browser game** in a single HTML file.
 Cross a 3600×2600 vale **on foot or in a little red car**, deliver parcels between
 named landmarks, and finish the five-stop **Grand Tour** before the festival lanterns light.
